@@ -127,7 +127,7 @@ De app wordt één app met de privé-planner en daarnaast groepen.
 **Pilot met één groep: Trust Marketing Tilburg**
 1. Aansluiten via een QR-code of link.
 2. Een sale invoeren in twee tikken: het bedrag (bijv. €10 of €15) en daarna een schaalvraag van 1 tot 10. De vraag is: "Hoe groot is de kans dat u volgend jaar nog steeds doneert?" De werver vult het antwoord van de donateur in.
-3. Een live ranglijst voor vandaag en deze week.
+3. Een live ranglijst voor vandaag en deze week. Alleen het bedrag telt mee; het antwoord op de schaalvraag niet.
 4. Een scorefeed met naam, tijd en emoji-reacties.
 5. Je eigen invoer kun je binnen 5 minuten ongedaan maken, daarna alleen de beheerder. Een correctie is altijd een zichtbare nieuwe regel.
 6. Een eindstand van de dag (top 5) als pushmelding en als tekstje om in WhatsApp te plakken.
