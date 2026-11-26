@@ -119,6 +119,23 @@ Een beveiligingscheck, voordat iemand anders dan Hazem de app gebruikt:
 - **Vals spelen met de klok:** afvinken vanaf de begintijd gebruikt nu de klok van de telefoon. Zet je die vooruit, dan kun je eerder afvinken. Bij een ranglijst moet Supabase het tijdstip controleren.
 - **Andermans gegevens:** als vrienden elkaars score kunnen zien, mogen ze alleen de score zien. Taken, notities en terugblik blijven privé. Let op: die staan allemaal samen in `planners`, dus scores delen gaat via `dagscores` en nooit via `planners`. Testen met twee testaccounts.
 
+## Nieuwe richting: groepen
+De app wordt één app met de privé-planner en daarnaast groepen.
+- Planner-gegevens komen nooit in de groepstabellen.
+- De groepscode staat in aparte bestanden, met hetzelfde Supabase-project en dezelfde inlogmethode.
+
+**Pilot met één groep: Trust Marketing Tilburg**
+1. Aansluiten via een QR-code of link.
+2. Een sale invoeren in twee tikken: het bedrag (bijv. €10 of €15) en daarna een schaalvraag van 1 tot 10.
+3. Een live ranglijst voor vandaag en deze week.
+4. Een scorefeed met naam, tijd en emoji-reacties.
+5. Je eigen invoer kun je binnen 5 minuten ongedaan maken, daarna alleen de beheerder. Een correctie is altijd een zichtbare nieuwe regel.
+6. Een eindstand van de dag (top 5) als pushmelding en als tekstje om in WhatsApp te plakken.
+
+**Later:** duels, stories, groepschat, evenementen en betalingen.
+
+**Vóór de pilot:** eerst de beveiligingscheck uit "Voor later, vóór vrienden en teams".
+
 ## Om te onthouden
 - Elke wijziging stuurt alle dagen opnieuw naar Supabase (één rij met alle gegevens, plus alle dagscores). Dat groeit elke dag. Wordt het traag, of komen er vrienden en teams bij, dan alleen de veranderde dagen versturen.
 - Bij testen in de lokale preview kan de browser een oude `app.js` uit de cache gebruiken. Laad de bestanden dan opnieuw met `fetch(..., { cache: "reload" })`.
